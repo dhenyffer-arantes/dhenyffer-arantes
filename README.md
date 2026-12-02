@@ -18,4 +18,4 @@ Graduanda em **Sistemas de Informação** na **Universidade Federal de Lavras (U
 
 ### 🔗 Onde me encontrar
 - **LinkedIn:** [linkedin.com/in/dhenyffer-arantes](https://www.linkedin.com/in/dhenyffer-arantes/)
-- **Currículo Lattes:** [lattes.cnpq.br/SEU-ID-AQUI](http://lattes.cnpq.br/SEU-ID-AQUI)
+- **Currículo Lattes:** [lattes.cnpq.br/SEU-ID-AQUI](http://lattes.cnpq.br/ID-provisorio
