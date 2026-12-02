@@ -1,16 +1,21 @@
-## Hi there 👋
+### Olá! Eu sou a Dhenyffer Arantes 👋
 
-<!--
-**dhenyffer-arantes/dhenyffer-arantes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graduanda em **Sistemas de Informação** na **Universidade Federal de Lavras (UFLA)** (previsão de conclusão: 2029), com foco em desenvolvimento **Backend** e engenharia de dados.
 
-Here are some ideas to get you started:
+- 💼 Atualmente atuo na área de dados do **Laboratório GEDAI (UFLA)**, trabalhando com consultas em bancos de dados e desenvolvimento de scripts de migração de dados.
+- 💻 Desenvolvo projetos pessoais voltados à construção de APIs RESTful, lógica de negócios e conteinerização de aplicações.
+- 🎯 Busco oportunidades de **estágio ou desenvolvimento júnior** em Backend.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tecnologias e Ferramentas
+- **Linguagens:** Java, JavaScript, C++, SQL
+- **Frameworks & Backend:** Spring Boot, Node.js, APIs RESTful
+- **Bancos de Dados:** MySQL, PostgreSQL, Modelagem Relacional
+- **Infraestrutura & Versionamento:** Docker, Git, GitHub, Linux
+
+---
+
+### 🔗 Onde me encontrar
+- **LinkedIn:** [linkedin.com/in/dhenyffer-arantes](https://www.linkedin.com/in/dhenyffer-arantes/)
+- **Currículo Lattes:** [lattes.cnpq.br/SEU-ID-AQUI](http://lattes.cnpq.br/SEU-ID-AQUI)
